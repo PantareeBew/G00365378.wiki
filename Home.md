@@ -27,6 +27,7 @@ This app has been created to provide food recipe information. Below is an user g
 ***
 
 # Recipe
+![recipe](https://github.com/PantareeBew/G00365378/blob/master/image/recipe.PNG)
 
-
+### In Recipe page you can enter search to find a recipe you like to cook! 
 
